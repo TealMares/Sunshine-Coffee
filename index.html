@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunshine Coffee</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+
+<!--Titulo de la página y una breve presentacion-->
+<body>
+    <header class="main-header">
+        <div class="container">
+            <!-- LOGO centrado -->
+            <div class="logo-container">
+              <img src="cafeteria.png" alt="Icono Coffee" class="logo">
+              <h1>Bienvenido a Sunshine Coffee</h1>
+            </div>
+        </div>
+    </header>
+
+
+<!--Menú de la página-->
+<nav class="navbar">
+  <!-- LOGO centrado -->
+    <div class="logo-container">
+    <img src="LOGO.png" alt="Logo Sunshine Coffee" class="logo">
+
+  <!-- Barra de menú -->
+  <ul class="nav-links">
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#horario">Horario</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+    <li><a href="datos.xml" target="_blank">Ver Catálogo</a></li>
+    <li><a href="#ubicacion">Ubicacion</a></li>
+  </ul>
+</nav>
+
+
+<!--Foto del local o negocio de la página-->
+    <main class="container">
+        <section id="intro" class="section-box">
+            <h2>🥐Bienvenido a Sunshine Coffee</h2>
+            <p>Un espacio donde el aroma del café se mezcla con la inspiración. Disfruta de nuestros desayunos, brunch y cócteles en un ambiente cálido y relajante.</p>
+            <img src="cafeteria.jpg" alt="" width="300" class="responsive-img">
+        </section>
+
+<!--Horario de atención-->
+        <section id="horario" class="section-box">
+            <h2 class="section-title">⏰ Nuestro Horario</h2>
+            <p></p>
+            <ul>
+                <li>Miércoles 8:00 a.m.–7:30 p.m.</li>
+                <li>Viernes	10:00 a.m.–9:30 p.m.</li>
+                <li>Sábado	2:00 p.m.–10:30 p.m.</li>
+            </ul>
+        </section>
+
+<!--Menú del local Bebidas, comida-->
+        <section id="menu" class="section-box layout-grid">
+            <h2 class="section-title">☕ Menú de Cafetería</h2>
+            
+            <div class="menu-col">
+                <h3>Opciones a Preferencias</h3>
+                <ul>
+                    <li>Leche de almendra: sabor suave y ligeramente dulce.</li>
+                    <li>Leche de avena: cremosa, con textura espesa y sabor neutro.</li>
+                    <li>Leche de soya: rica en proteínas, sabor más fuerte.</li>
+                    <li>Leche entera: cremosa y rica, la más común.</li>
+                    <li>Leche semidescremada: menos grasa, sabor más ligero</li>
+                    <li>Leche deslactosada: para personas con intolerancia a la lactosa</li>
+                </ul>
+            </div>
+
+            <div class="menu-col">
+                <h3>Extras y Recomendaciones</h3>
+                <ol>
+                    <li>Cheesecake</li>
+                    <li>Brownie</li>
+                    <li>Panqué de platano</li>
+                    <li>Galleta de temporada</li>
+                </ol>
+            </div>
+
+<!--Tablas con Precios del Menú-->
+            <div class="full-width">
+                <h3>🍵 Lattes</h3>
+                <table>
+                    <thead>
+                    <tr class="promo-row">
+                            <th>Producto</th>
+                            <th>Descripcion</th>
+                            <th>Precio</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>Latte clasico</th>
+                            <td>Espresso suave con leche vaporizada.</td>
+                            <td>$55</td>
+                        </tr>
+                            <tr>
+                            <th>Latte Vainilla</th>
+                            <td>Toque dulce con esencia natural de vainilla.</td>
+                            <td>$60</td>
+                        </tr>
+                            <tr>
+                            <th>Latte Caramelo</th>
+                            <td>Cremoso con jarabe de caramelo artesanal.</td>
+                            <td>$60</td>
+                        </tr>
+                            <tr>
+                            <th>Latte Oreo</th>
+                            <td>Cremoso con toppings de oreo.</td>
+                            <td>$75</td>
+                        </tr>
+                            <tr>
+                            <th>Latte Mocha</th>
+                            <td>Espresso suave con Moka blanco o regular.</td>
+                            <td>$55</td>
+                        </tr>
+                            <tr>
+                            <th>Latte Crema Irlandesa</th>
+                            <td>Hecho con leche de almendra, ideal para veganos.</td>
+                            <td>$60</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="full-width">
+                <h3>🧋 Frappés</h3>
+                <table>
+                    <thead>
+                    <tr class="promo-row">
+                            <th>Producto</th>
+                            <th>Descripcion</th>
+                            <th>Precio</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>Frappé Mocha</th>
+                            <td>Café, chocolate y hielo, coronado con crema batida.</td>
+                            <td>$65</td>
+                        </tr>
+                            <tr>
+                            <th>Frappé Vainilla</th>
+                            <td> Té verde japonés con leche y hielo.</td>
+                            <td>$70</td>
+                        </tr>
+                            <tr>
+                            <th>Frappé Oreo</th>
+                            <td>Galletas Oreo trituradas con crema y chocolate.</td>
+                            <td>$70</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="full-width">
+                <h3>🍽️ Comidas</h3>
+                <table>
+                    <thead>
+                    <tr class="promo-row">
+                            <th>Producto</th>
+                            <th>Descripcion</th>
+                            <th>Precio</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>Sándwich Caprese</th>
+                            <td>Pan artesanal, tomate, mozzarella y pesto.</td>
+                            <td>$85</td>
+                        </tr>
+                            <tr>
+                            <th>Wrap de Pollo</th>
+                            <td>Pollo a la parrilla, vegetales y aderezo ranch.</td>
+                            <td>$90</td>
+                        </tr>
+                            <tr>
+                            <th>Ensalada César</th>
+                            <td>echuga romana, pollo, crutones y aderezo César.</td>
+                            <td>$85</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+</section>
+
+<!--Mapa con la ubicación del negocio o local-->
+        <section id="ubicacion" class="section-box">
+            <h2>📍Visita nuestro local</h2>
+            <p>Nos encontramos en el Tecnologico Nacional de Ciudad Juárez</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3393.847801599201!2d-106.42394532438044!3d31.72005227412318!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86e75dc249fd3e4b%3A0x58a769357165487b!2sTecNM%20-%20Campus%20Cd.%20Ju%C3%A1rez!5e0!3m2!1ses-419!2smx!4v1763002423567!5m2!1ses-419!2smx" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </section>
+
+<!--Formulario-->
+        <section id="contacto" class="section-box">
+            <h2 class="section-title">👤 Contáctanos</h2>
+            <form id="contact-form" method="POST">
+                
+                <label for="">Nombre</label>
+                <input 
+                type="text" 
+                id="nombre" 
+                name="nombre" 
+                required placeholder="Escribe tu nombre completo">
+                
+                <label for="">Correo electronico</label>
+                <input 
+                type="email" 
+                id="correo" 
+                name="correo" 
+                required placeholder="ejemplo@correo.com">
+                
+                <label for="">Numero de celular</label>
+                <input 
+                type="tel" 
+                id="celular" 
+                pattern="[0-9]{10}" 
+                required placeholder="Debe contener 10 dígitos numéricos">
+
+                <label for="asunto"></label>
+                <select id="asunto" name="asunto" required>
+                    <option value="">Selecciona un asunto</option>
+                    <option value="Sujerencia">Sugerencia de menú</option>
+                    <option value="Queja">Queja o aclaracion</option>
+                    <option value="Duda">Dudas sobre menu de temporada</option>
+                    <option value="Otro">Otro asunto</option>
+                </select>
+                
+                <label for="mensaje">Mensaje:</label>
+                <textarea 
+                id="mensaje" 
+                name="mensaje" 
+                rows="5" 
+                required placeholder="Escribe tu mensaje (Mínimo 10 caracteres)" 
+                pattern=".{10,}" 
+                title="El mensaje debe tener al menos 10 caracteres."></textarea>
+                
+                <button type="submit" class="submit-button">Enviar Mensaje</button>
+            </form>
+        </section>
+        <script>
+        // COMENTARIOS EN CÓDIGO: Función para manejar el envío y usar localStorage
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            // 1. Prevenir el envío normal del formulario (Evita la recarga/navegación)
+            event.preventDefault(); 
+            
+            // 2. Recolectar datos del formulario
+            const formData = {
+                nombre: document.getElementById('nombre').value,
+                correo: document.getElementById('correo').value,
+                celular: document.getElementById('celular').value,
+                asunto: document.getElementById('asunto').value,
+                mensaje: document.getElementById('mensaje').value,
+                fechaEnvio: new Date().toLocaleString()
+            };
+
+            // 3. Guardar los datos como una cadena JSON en localStorage
+            try {
+                // localStorage solo guarda cadenas, así que convertimos el objeto a JSON
+                localStorage.setItem('contactoCafeTec', JSON.stringify(formData));
+                
+                // 4. Mostrar una notificación al usuario y limpiar formulario
+                alert('¡Mensaje guardado localmente! (Datos almacenados en localStorage)');
+                this.reset(); // Limpia los campos del formulario
+                
+                console.log('Datos guardados en localStorage:', formData);
+
+            } catch (e) {
+                alert('Error al intentar guardar los datos localmente. El navegador no soporta o tiene lleno el Local Storage.');
+                console.error("Error de Local Storage:", e);
+            }
+        });
+    </script>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Sunshine Coffee. Un proyecto estudiantil. | <a href="aviso.html">Aviso de Privacidad</a></p>
+        </div>
+    </footer>
+</body>
+</html>

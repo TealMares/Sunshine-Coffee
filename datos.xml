@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo_productos>
+    <producto id="P001">
+        <nombre>Té Chai Latte </nombre>
+        <tipo>Bebida Caliente</tipo>
+        <precio moneda="MXN">60.00</precio>
+        <descripcion>Té especiado con leche, reconfortante y aromático.</descripcion>
+    </producto>
+    <producto id="P002">
+        <nombre>Chocolate Caliente</nombre>
+        <tipo>Bebida Caliente</tipo>
+        <precio moneda="MXN">55.00</precio>
+        <descripcion>Cacao artesanal con leche cremosa.</descripcion>
+    </producto>
+    <producto id="P003">
+        <nombre>Smoothie de Frutas</nombre>
+        <tipo>Plátano, fresa y mango con leche vegetal</tipo>
+        <precio moneda="MXN">60.00</precio>
+        <descripcion>Batido cremoso, hecho de frutas frescas o congeladas.</descripcion>
+    </producto>
+</catalogo_productos>
+
+
+
